@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'dfx/coupon-audit-and-analytics-for-woocommerce',
-        'pretty_version' => '0.4.1',
-        'version' => '0.4.1.0',
-        'reference' => '6de5e00f155b6f5830111887d36c61e6e2658496',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => 'd7d6bf5f507be355071c6058a2faa2cdff747314',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'dfx/coupon-audit-and-analytics-for-woocommerce' => array(
-            'pretty_version' => '0.4.1',
-            'version' => '0.4.1.0',
-            'reference' => '6de5e00f155b6f5830111887d36c61e6e2658496',
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => 'd7d6bf5f507be355071c6058a2faa2cdff747314',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
