@@ -4,7 +4,7 @@ Tags: woocommerce, coupons, analytics, discounts, profit
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.5.0
+Stable tag: 0.5.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -65,20 +65,25 @@ Where cost is only partly known, the margin says so and states how much of it is
 real. Where no cost is known at all, no margin is shown. A wrong number in a
 financial dashboard destroys trust far faster than a missing number builds it.
 
-= The paid add-on =
+= The paid version =
 
-Coupon Audit and Analytics Premium installs alongside this plugin and adds to
-it. It brings its own code rather than a key that switches on something already
-sitting here.
+Coupon Audit and Analytics Premium is this plugin with more in it. It replaces
+this one rather than sitting beside it: installing the paid version deactivates
+the free one automatically, and your settings and the figures already gathered
+carry straight over.
+
+It is not a licence key that switches on something already sitting here. The
+paid features are not in this plugin at all — they ship in the paid build and
+nowhere else.
 
 * **A year of margin history.** The margin report covers 365 days.
 * **Export to CSV.** The audit with its findings, and the margin figures, as
   they are on screen — whatever you have filtered the list down to.
 * **Net margin.** Gross margin less what it cost to take the money. The fee is
-  read from the gateway that actually charged it, and Stripe is what is
-  supported today; another gateway can be added with a filter. Where no fee was
+  read from the gateway that actually charged it — Stripe, WooPayments and
+  PayPal are supported, and another can be added with a filter. Where no fee was
   recorded, or where it was settled in a different currency from the order, the
-  figure says so instead of guessing — a confident wrong margin is worse than an
+  figure says so instead of guessing: a confident wrong margin is worse than an
   honest gap.
 
 What it costs, and how to get it: https://davefx.com/en/wordpress-plugins/coupon-audit-and-analytics-for-woocommerce/
@@ -146,7 +151,7 @@ Your shop's data, no — not a coupon, not an order, not a customer. Everything
 the plugin reports is worked out on your own server and stays there.
 
 The plugin does contact one outside service, Freemius, to check for updates and
-to license the paid add-on. It also asks whether you are willing to send
+to license the paid version. It also asks whether you are willing to send
 diagnostics about the site itself, such as its address and the version of
 WordPress it runs. It asks before sending anything, you can say no, and saying no
 changes nothing about how the plugin works. "Third Party Services" below lists
@@ -174,7 +179,7 @@ If you opt in, Freemius receives:
 * whether the site is a local development install
 
 Separately from the opt-in, the plugin contacts freemius.com to check for plugin
-updates and, where the paid add-on is installed, to validate its licence key.
+updates and, where the paid version is installed, to validate its licence key.
 
 = What is never sent =
 
@@ -190,10 +195,19 @@ calculated on your own server, from your own database, and stays there.
 
 == Changelog ==
 
+= 0.5.1 =
+* Corrects this page. It described the paid version as installing alongside the
+  free one; it replaces it — installing the paid version deactivates the free
+  one automatically, and your settings and figures carry over. The 0.5.0
+  description reached the directory before that correction did.
+* Net margin reads payment fees from Stripe, WooPayments and PayPal, not from
+  Stripe alone as the previous description said.
+* No change to any screen or to any figure.
+
 = 0.5.0 =
-* A paid add-on is now available: a year of margin history, CSV export, and
-  margin after payment fees. It installs alongside this plugin; see "The paid
-  add-on" above.
+* A paid version is now available: a year of margin history, CSV export, and
+  margin after payment fees. It replaces this plugin rather than sitting beside
+  it; see "The paid version" above.
 * The plugin now asks, once, whether you are willing to share diagnostics about
   the site. You can decline and everything keeps working. "Third Party Services"
   below says exactly what that covers.
@@ -252,8 +266,12 @@ calculated on your own server, from your own database, and stays there.
 
 == Upgrade Notice ==
 
+= 0.5.1 =
+Corrections to the plugin's description only. Nothing about the plugin itself
+changes.
+
 = 0.5.0 =
-A paid add-on is now available, and the plugin will ask once whether you are
+A paid version is now available, and the plugin will ask once whether you are
 willing to share diagnostics about the site. You can decline; nothing about how
 it works depends on the answer, and your shop's data is never sent either way.
 No screen or figure changes.
