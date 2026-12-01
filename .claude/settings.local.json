@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bin/release.sh *)",
+      "Bash(./bin/release.sh *)",
+      "Bash(bash bin/release.sh *)",
+      "Bash(composer run release *)",
+      "Bash(/home/davefx/proyectos/dfx-plugins/coupon-audit-and-analytics-for-woocommerce-premium/bin/release.sh *)",
+      "Bash(bash /home/davefx/proyectos/dfx-plugins/coupon-audit-and-analytics-for-woocommerce-premium/bin/release.sh *)",
+      "Bash(composer -d /home/davefx/proyectos/dfx-plugins/coupon-audit-and-analytics-for-woocommerce-premium run release *)",
+      "Bash(composer -d ../coupon-audit-and-analytics-for-woocommerce-premium run release *)",
+      "Bash(../coupon-audit-and-analytics-for-woocommerce-premium/bin/release.sh *)",
+      "Bash(bash ../coupon-audit-and-analytics-for-woocommerce-premium/bin/release.sh *)"
+    ]
+  }
+}
